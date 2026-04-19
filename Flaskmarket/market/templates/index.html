@@ -1,0 +1,24 @@
+{% extends 'base.html' %}
+{% block title %}
+    Welcome to SHOPKART
+{% endblock %}
+
+{% block content %}
+    <div class="container text-center">
+    <div class="glass-container"> 
+        <h1 class="display-4 font-weight-normal">SHOPKART</h1>
+        <p class="lead font-weight-normal">Start purchasing products by clicking the link below</p>
+        <a class="btn btn-primary btn-lg" href="{{ url_for('market_page') }}">Get Started</a>
+
+        <div style="margin-top: 60px; padding-top: 20px; border-top: 1px solid rgba(255,255,255,0.1);">
+            <p style="font-size: 0.9rem; color: #bbb;">Connect with the Developer:</p>
+            <a href="https://github.com/abhyudayashukla1101" target="_blank" style="color: white; margin: 0 15px; text-decoration: none;">
+                <i class="fab fa-github"></i> GitHub
+            </a>
+            <a href="https://linkedin.com/in/abhyudaya-shukla-b1a831274/" target="_blank" style="color: #0077b5; margin: 0 15px; text-decoration: none;">
+                <i class="fab fa-linkedin"></i> LinkedIn
+            </a>
+        </div>
+    </div>
+</div>
+{% endblock %}
